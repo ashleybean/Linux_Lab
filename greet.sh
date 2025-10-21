@@ -5,3 +5,4 @@ else
 	read -p "Enter your name: " NAME
 	echo "Welcome to the LINUX Reasearch Lab, $NAME!"
 fi
+# Q2(c) formatting update
