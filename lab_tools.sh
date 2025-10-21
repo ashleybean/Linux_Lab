@@ -8,6 +8,9 @@ show_user() {
 	echo "User: $USER on $HOSTNAME"
 }
 
-# Test both functions
-show_date
-show_user
+main() {
+	show_date
+	show_user
+}
+
+main
